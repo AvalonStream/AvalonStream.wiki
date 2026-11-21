@@ -8,8 +8,8 @@ This guide walks you through installing Avalon, completing the initial configura
 
 Download Avalon from one of the following official sources:
 
-- **Official Website**
-- **GitHub Releases**
+- [Official Website](https://avalons.cc)
+- [GitHub Releases](https://github.com/AvalonStream/AvalonStream/releases)
 
 The installer filename follows this format:
 
